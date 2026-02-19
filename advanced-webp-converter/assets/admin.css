@@ -1,0 +1,118 @@
+/* Admin styles for WebP Converter */
+.awc-status-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.awc-status-card h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.awc-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.awc-badge-success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.awc-badge-warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.awc-badge-error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.awc-progress-container {
+    background: #f0f0f0;
+    height: 30px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.awc-progress-bar {
+    height: 100%;
+    background: linear-gradient(45deg, #0073aa, #00a0d2);
+    width: 0%;
+    transition: width 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.awc-progress-bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: linear-gradient(
+        45deg,
+        rgba(255,255,255,0.15) 25%,
+        transparent 25%,
+        transparent 50%,
+        rgba(255,255,255,0.15) 50%,
+        rgba(255,255,255,0.15) 75%,
+        transparent 75%,
+        transparent
+    );
+    background-size: 30px 30px;
+    animation: awc-stripes 1s linear infinite;
+}
+
+@keyframes awc-stripes {
+    0% { background-position: 0 0; }
+    100% { background-position: 30px 0; }
+}
+
+.awc-toolbar {
+    background: #f9f9f9;
+    border: 1px solid #e5e5e5;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 3px;
+}
+
+.awc-button-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.awc-button-group .button {
+    margin-right: 5px;
+}
+
+.awc-notice {
+    padding: 12px 15px;
+    margin: 15px 0;
+    border-left: 4px solid #00a0d2;
+    background: #fff;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.awc-notice-success {
+    border-left-color: #46b450;
+}
+
+.awc-notice-error {
+    border-left-color: #dc3232;
+}
+
+.awc-notice-warning {
+    border-left-color: #ffb900;
+}

@@ -1,0 +1,224 @@
+# Advanced WebP Converter - Translation Template
+# Copyright (C) 2025 Mrunal Murkar
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Advanced WebP Converter 3.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/advanced-webp-converter\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-03-19T10:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.0\n"
+"X-Domain: advanced-webp-converter\n"
+
+#: advanced-webp-converter.php:25
+msgid "Advanced WebP Converter"
+msgstr ""
+
+#: advanced-webp-converter.php:26
+msgid "Convert images to WebP and serve them to supported browsers automatically"
+msgstr ""
+
+#: includes/class-admin.php:45
+msgid "WebP Converter"
+msgstr ""
+
+#: includes/class-admin.php:55
+msgid "Bulk Convert"
+msgstr ""
+
+#: includes/class-admin.php:68
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:82
+msgid "WebP Quality"
+msgstr ""
+
+#: includes/class-admin.php:83
+msgid "Set WebP image quality (1-100). Higher quality means larger file size."
+msgstr ""
+
+#: includes/class-admin.php:89
+msgid "Max Dimensions"
+msgstr ""
+
+#: includes/class-admin.php:90
+msgid "Set 0 for no limit. Images larger than these dimensions will be resized."
+msgstr ""
+
+#: includes/class-admin.php:96
+msgid "Auto Convert on Upload"
+msgstr ""
+
+#: includes/class-admin.php:97
+msgid "Automatically convert images when uploaded"
+msgstr ""
+
+#: includes/class-admin.php:103
+msgid "Serve WebP"
+msgstr ""
+
+#: includes/class-admin.php:104
+msgid "Serve WebP images to supporting browsers"
+msgstr ""
+
+#: includes/class-admin.php:110
+msgid "Conversion Method"
+msgstr ""
+
+#: includes/class-admin.php:111
+msgid "Select the method to use for converting images"
+msgstr ""
+
+#: includes/class-admin.php:130
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-admin.php:145
+msgid "Test WebP Delivery"
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "Click the button below to test if your browser receives WebP images:"
+msgstr ""
+
+#: includes/class-admin.php:147
+msgid "Test Browser Support"
+msgstr ""
+
+#: includes/class-admin.php:148
+msgid "Test Image Conversion"
+msgstr ""
+
+#: includes/class-admin.php:165
+msgid "Quick Stats"
+msgstr ""
+
+#: includes/class-admin.php:171
+msgid "Total Images:"
+msgstr ""
+
+#: includes/class-admin.php:174
+msgid "Converted to WebP:"
+msgstr ""
+
+#: includes/class-admin.php:177
+msgid "Pending Conversion:"
+msgstr ""
+
+#: includes/class-admin.php:184
+msgid "Convert Pending Images"
+msgstr ""
+
+#: includes/class-admin.php:222
+msgid "Your browser supports WebP"
+msgstr ""
+
+#: includes/class-admin.php:222
+msgid "Your browser does NOT support WebP"
+msgstr ""
+
+#: includes/class-admin.php:224
+msgid "WebP images will be served automatically. Open Network tab (F12) and refresh to see .webp files."
+msgstr ""
+
+#: includes/class-admin.php:226
+msgid "Original JPEG/PNG images will be served as fallback."
+msgstr ""
+
+#: includes/class-admin.php:244
+msgid "Bulk Convert Images to WebP"
+msgstr ""
+
+#: includes/class-admin.php:247
+msgid "This tool will convert all your images to WebP format. The process runs in batches to avoid server overload."
+msgstr ""
+
+#: includes/class-admin.php:253
+msgid "Conversion Progress"
+msgstr ""
+
+#: includes/class-admin.php:259
+msgid "Start Bulk Conversion"
+msgstr ""
+
+#: includes/class-admin.php:260
+msgid "Pause"
+msgstr ""
+
+#: includes/class-admin.php:261
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-admin.php:267
+msgid "Image List"
+msgstr ""
+
+#: includes/class-admin.php:274
+msgid "ID"
+msgstr ""
+
+#: includes/class-admin.php:275
+msgid "Filename"
+msgstr ""
+
+#: includes/class-admin.php:276
+msgid "Size"
+msgstr ""
+
+#: includes/class-admin.php:277
+msgid "Type"
+msgstr ""
+
+#: includes/class-admin.php:278
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin.php:280
+msgid "Loading images..."
+msgstr ""
+
+#: includes/class-converter.php:49
+msgid "Image converted successfully"
+msgstr ""
+
+#: includes/class-converter.php:52
+msgid "Conversion failed"
+msgstr ""
+
+#: includes/class-delivery.php:35
+msgid "WebP delivery is enabled"
+msgstr ""
+
+#: includes/class-delivery.php:36
+msgid "WebP delivery is disabled"
+msgstr ""
+
+#: includes/class-delivery.php:123
+msgid "WebP image served"
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+msgid "Advanced WebP Converter"
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+msgid "https://yourwebsite.com/advanced-webp-converter"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid "Convert images to WebP and serve them to supported browsers automatically"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "Mrunal Murkar"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://github.com/mrunalmurkar"
+msgstr ""
